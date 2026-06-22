@@ -1,0 +1,280 @@
+nohup: ignoring input
+/home/dcorsi/miniconda3/envs/FEARL/lib/python3.12/site-packages/pygame/pkgdata.py:25: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import resource_stream, resource_exists
+/home/dcorsi/miniconda3/envs/FEARL/lib/python3.12/site-packages/genesis/__init__.py:39: UserWarning: 'torch<2.8.0' is not supported. Please upgrade pytorch manually: https://pytorch.org/get-started/locally/
+  warn("'torch<2.8.0' is not supported. Please upgrade pytorch manually: https://pytorch.org/get-started/locally/")
+
+========================================================
+  PPO — MLP on pystretch (obstacles)
+========================================================
+  device        : cuda
+  env           : pystretch
+  num_envs      : 8
+  total_steps   : 5,000,000
+  steps/update  : 2,048  (2441 updates)
+  hidden_dim    : 128
+  lr            : 0.0003
+  init_ckpt     : none (random init)
+========================================================
+
+Building pystretch (8 envs) …
+  step    20,480  upd    10  pol -0.0066  val 0.0728  ent 0.880  ec 0.0199  rew +0.548  sr  28.0%  col  69.5%  489 fps
+  step    40,960  upd    20  pol -0.0047  val 0.0528  ent 0.689  ec 0.0199  rew +1.467  sr  41.5%  col  49.5%  485 fps
+  step    61,440  upd    30  pol -0.0034  val 0.1600  ent 0.589  ec 0.0198  rew +2.263  sr  52.5%  col  33.0%  484 fps
+  step    81,920  upd    40  pol -0.0018  val 0.1218  ent 0.569  ec 0.0198  rew +2.807  sr  62.5%  col  31.5%  483 fps
+  step   102,400  upd    50  pol -0.0019  val 0.2539  ent 0.672  ec 0.0197  rew +3.223  sr  70.0%  col  27.0%  484 fps
+  step   122,880  upd    60  pol -0.0038  val 0.2530  ent 0.672  ec 0.0196  rew +3.373  sr  72.5%  col  25.0%  484 fps
+  step   143,360  upd    70  pol -0.0025  val 0.2276  ent 0.682  ec 0.0196  rew +2.724  sr  62.5%  col  35.0%  484 fps
+  step   163,840  upd    80  pol -0.0020  val 0.2873  ent 0.630  ec 0.0195  rew +3.101  sr  68.5%  col  30.0%  484 fps
+  step   184,320  upd    90  pol -0.0028  val 0.2758  ent 0.675  ec 0.0194  rew +3.438  sr  73.0%  col  22.0%  484 fps
+  step   204,800  upd   100  pol -0.0020  val 0.1839  ent 0.670  ec 0.0194  rew +3.660  sr  77.5%  col  21.0%  484 fps
+  step   225,280  upd   110  pol -0.0022  val 0.2127  ent 0.704  ec 0.0193  rew +3.022  sr  67.0%  col  29.5%  484 fps
+  step   245,760  upd   120  pol -0.0021  val 0.1731  ent 0.761  ec 0.0193  rew +3.718  sr  78.5%  col  19.5%  484 fps
+  step   266,240  upd   130  pol -0.0017  val 0.1445  ent 0.748  ec 0.0192  rew +3.105  sr  68.5%  col  29.0%  484 fps
+  step   286,720  upd   140  pol -0.0027  val 0.1331  ent 0.769  ec 0.0191  rew +2.957  sr  66.0%  col  33.0%  485 fps
+  step   307,200  upd   150  pol -0.0017  val 0.2380  ent 0.709  ec 0.0191  rew +3.414  sr  73.5%  col  25.0%  485 fps
+  step   327,680  upd   160  pol -0.0027  val 0.2927  ent 0.720  ec 0.0190  rew +3.827  sr  80.5%  col  19.0%  485 fps
+  step   348,160  upd   170  pol -0.0036  val 0.1968  ent 0.698  ec 0.0190  rew +3.495  sr  75.0%  col  24.0%  485 fps
+  step   368,640  upd   180  pol -0.0035  val 0.2853  ent 0.716  ec 0.0189  rew +3.790  sr  80.0%  col  19.5%  485 fps
+  step   389,120  upd   190  pol -0.0016  val 0.2216  ent 0.691  ec 0.0188  rew +3.576  sr  76.5%  col  23.5%  485 fps
+  step   409,600  upd   200  pol -0.0024  val 0.2585  ent 0.742  ec 0.0188  rew +3.864  sr  80.5%  col  19.0%  485 fps
+  step   430,080  upd   210  pol -0.0046  val 0.2543  ent 0.669  ec 0.0187  rew +3.678  sr  78.0%  col  21.0%  485 fps
+  step   450,560  upd   220  pol -0.0031  val 0.2309  ent 0.673  ec 0.0186  rew +3.874  sr  81.5%  col  18.5%  485 fps
+  step   471,040  upd   230  pol -0.0025  val 0.2044  ent 0.648  ec 0.0186  rew +4.047  sr  84.0%  col  16.0%  485 fps
+  step   491,520  upd   240  pol -0.0062  val 0.1990  ent 0.630  ec 0.0185  rew +4.012  sr  83.5%  col  16.5%  485 fps
+  step   512,000  upd   250  pol -0.0019  val 0.1684  ent 0.609  ec 0.0185  rew +4.166  sr  86.0%  col  12.0%  485 fps
+  step   532,480  upd   260  pol -0.0046  val 0.2180  ent 0.619  ec 0.0184  rew +4.448  sr  90.5%  col   9.0%  485 fps
+  step   552,960  upd   270  pol -0.0034  val 0.2302  ent 0.618  ec 0.0183  rew +4.160  sr  85.5%  col  14.0%  485 fps
+  step   573,440  upd   280  pol -0.0034  val 0.2047  ent 0.617  ec 0.0183  rew +4.455  sr  90.5%  col   9.0%  485 fps
+  step   593,920  upd   290  pol -0.0051  val 0.1626  ent 0.620  ec 0.0182  rew +4.124  sr  85.5%  col  14.5%  485 fps
+  step   614,400  upd   300  pol -0.0046  val 0.1910  ent 0.621  ec 0.0182  rew +4.115  sr  85.0%  col  15.0%  485 fps
+  step   634,880  upd   310  pol -0.0039  val 0.1946  ent 0.608  ec 0.0181  rew +4.386  sr  89.0%  col  11.0%  485 fps
+  step   655,360  upd   320  pol -0.0042  val 0.2205  ent 0.599  ec 0.0180  rew +4.515  sr  91.0%  col   9.0%  485 fps
+  step   675,840  upd   330  pol -0.0023  val 0.1761  ent 0.595  ec 0.0180  rew +4.550  sr  91.5%  col   8.5%  485 fps
+  step   696,320  upd   340  pol -0.0018  val 0.1447  ent 0.591  ec 0.0179  rew +4.244  sr  87.0%  col  13.0%  485 fps
+  step   716,800  upd   350  pol -0.0058  val 0.2057  ent 0.607  ec 0.0178  rew +4.409  sr  89.5%  col  10.5%  485 fps
+  step   737,280  upd   360  pol -0.0050  val 0.1339  ent 0.591  ec 0.0178  rew +4.485  sr  90.5%  col   9.5%  485 fps
+  step   757,760  upd   370  pol -0.0040  val 0.1806  ent 0.616  ec 0.0177  rew +4.365  sr  89.0%  col  11.0%  485 fps
+  step   778,240  upd   380  pol -0.0078  val 0.1477  ent 0.596  ec 0.0177  rew +4.613  sr  93.0%  col   7.0%  485 fps
+  step   798,720  upd   390  pol -0.0080  val 0.1778  ent 0.574  ec 0.0176  rew +4.671  sr  93.5%  col   6.5%  485 fps
+  step   819,200  upd   400  pol -0.0019  val 0.1204  ent 0.581  ec 0.0175  rew +4.465  sr  90.5%  col   9.5%  485 fps
+  step   839,680  upd   410  pol -0.0031  val 0.1781  ent 0.561  ec 0.0175  rew +4.304  sr  87.5%  col  12.0%  485 fps
+  step   860,160  upd   420  pol -0.0027  val 0.1389  ent 0.578  ec 0.0174  rew +4.498  sr  91.0%  col   9.0%  485 fps
+  step   880,640  upd   430  pol -0.0041  val 0.1355  ent 0.584  ec 0.0174  rew +4.622  sr  93.0%  col   7.0%  485 fps
+  step   901,120  upd   440  pol -0.0025  val 0.1746  ent 0.573  ec 0.0173  rew +4.537  sr  91.0%  col   9.0%  485 fps
+  step   921,600  upd   450  pol -0.0024  val 0.1281  ent 0.572  ec 0.0172  rew +4.318  sr  87.5%  col  12.5%  485 fps
+  step   942,080  upd   460  pol -0.0039  val 0.1726  ent 0.587  ec 0.0172  rew +4.744  sr  94.5%  col   5.5%  486 fps
+  step   962,560  upd   470  pol -0.0052  val 0.0683  ent 0.581  ec 0.0171  rew +4.630  sr  93.0%  col   6.5%  486 fps
+  step   983,040  upd   480  pol -0.0080  val 0.2177  ent 0.569  ec 0.0171  rew +4.788  sr  95.5%  col   3.5%  486 fps
+
+  ── EVAL @ 1,001,472 ──  success rate: 100.0%  ★ new best
+
+  step 1,003,520  upd   490  pol -0.0038  val 0.1303  ent 0.585  ec 0.0170  rew +4.868  sr  96.5%  col   2.5%  485 fps
+  step 1,024,000  upd   500  pol -0.0025  val 0.1064  ent 0.583  ec 0.0169  rew +4.877  sr  96.5%  col   3.0%  485 fps
+  step 1,044,480  upd   510  pol -0.0014  val 0.0754  ent 0.565  ec 0.0169  rew +4.826  sr  95.5%  col   4.0%  485 fps
+  step 1,064,960  upd   520  pol -0.0023  val 0.0870  ent 0.592  ec 0.0168  rew +4.840  sr  96.0%  col   3.5%  485 fps
+  step 1,085,440  upd   530  pol -0.0053  val 0.1286  ent 0.584  ec 0.0167  rew +5.020  sr  99.0%  col   1.0%  486 fps
+  step 1,105,920  upd   540  pol -0.0011  val 0.1411  ent 0.561  ec 0.0167  rew +4.881  sr  96.5%  col   3.5%  486 fps
+  step 1,126,400  upd   550  pol -0.0025  val 0.0458  ent 0.574  ec 0.0166  rew +4.570  sr  91.5%  col   7.0%  486 fps
+  step 1,146,880  upd   560  pol -0.0035  val 0.0644  ent 0.578  ec 0.0166  rew +4.786  sr  95.0%  col   5.0%  486 fps
+  step 1,167,360  upd   570  pol -0.0053  val 0.0895  ent 0.583  ec 0.0165  rew +4.549  sr  91.0%  col   8.5%  486 fps
+  step 1,187,840  upd   580  pol -0.0014  val 0.1888  ent 0.566  ec 0.0164  rew +4.913  sr  97.0%  col   2.5%  486 fps
+  step 1,208,320  upd   590  pol -0.0028  val 0.1050  ent 0.554  ec 0.0164  rew +4.805  sr  95.5%  col   4.0%  486 fps
+  step 1,228,800  upd   600  pol -0.0016  val 0.0816  ent 0.589  ec 0.0163  rew +4.639  sr  92.5%  col   6.5%  486 fps
+  step 1,249,280  upd   610  pol -0.0019  val 0.1848  ent 0.576  ec 0.0163  rew +4.883  sr  96.5%  col   3.5%  486 fps
+  step 1,269,760  upd   620  pol -0.0032  val 0.1780  ent 0.591  ec 0.0162  rew +4.908  sr  97.0%  col   2.5%  486 fps
+  step 1,290,240  upd   630  pol -0.0009  val 0.1274  ent 0.582  ec 0.0161  rew +4.750  sr  94.5%  col   5.0%  487 fps
+  step 1,310,720  upd   640  pol -0.0002  val 0.1497  ent 0.551  ec 0.0161  rew +4.827  sr  96.0%  col   3.5%  487 fps
+  step 1,331,200  upd   650  pol -0.0018  val 0.1539  ent 0.578  ec 0.0160  rew +4.809  sr  95.5%  col   4.5%  487 fps
+  step 1,351,680  upd   660  pol -0.0016  val 0.1468  ent 0.553  ec 0.0159  rew +4.823  sr  95.5%  col   4.0%  487 fps
+  step 1,372,160  upd   670  pol -0.0023  val 0.2145  ent 0.590  ec 0.0159  rew +4.904  sr  97.0%  col   3.0%  487 fps
+  step 1,392,640  upd   680  pol -0.0075  val 0.2711  ent 0.608  ec 0.0158  rew +4.941  sr  97.5%  col   2.5%  487 fps
+  step 1,413,120  upd   690  pol -0.0060  val 0.1128  ent 0.612  ec 0.0158  rew +4.868  sr  96.5%  col   3.5%  487 fps
+  step 1,433,600  upd   700  pol -0.0025  val 0.0780  ent 0.566  ec 0.0157  rew +4.721  sr  94.0%  col   6.0%  487 fps
+  step 1,454,080  upd   710  pol -0.0026  val 0.1022  ent 0.603  ec 0.0156  rew +4.722  sr  94.0%  col   5.0%  487 fps
+  step 1,474,560  upd   720  pol -0.0043  val 0.2284  ent 0.655  ec 0.0156  rew +4.856  sr  96.0%  col   4.0%  487 fps
+  step 1,495,040  upd   730  pol -0.0015  val 0.1055  ent 0.681  ec 0.0155  rew +4.715  sr  94.0%  col   6.0%  487 fps
+  step 1,515,520  upd   740  pol -0.0035  val 0.1740  ent 0.709  ec 0.0155  rew +4.544  sr  91.5%  col   8.5%  487 fps
+  step 1,536,000  upd   750  pol -0.0037  val 0.1697  ent 0.696  ec 0.0154  rew +4.837  sr  96.0%  col   4.0%  488 fps
+  step 1,556,480  upd   760  pol -0.0043  val 0.1856  ent 0.785  ec 0.0153  rew +4.775  sr  95.0%  col   5.0%  488 fps
+  step 1,576,960  upd   770  pol -0.0019  val 0.1727  ent 0.747  ec 0.0153  rew +4.732  sr  94.0%  col   6.0%  488 fps
+  step 1,597,440  upd   780  pol -0.0040  val 0.4508  ent 0.695  ec 0.0152  rew +4.927  sr  97.5%  col   2.5%  488 fps
+  step 1,617,920  upd   790  pol -0.0030  val 0.2121  ent 0.712  ec 0.0151  rew +4.704  sr  94.0%  col   6.0%  488 fps
+  step 1,638,400  upd   800  pol -0.0026  val 0.2401  ent 0.749  ec 0.0151  rew +4.852  sr  96.0%  col   4.0%  488 fps
+  step 1,658,880  upd   810  pol -0.0068  val 0.2820  ent 0.752  ec 0.0150  rew +4.800  sr  95.0%  col   5.0%  488 fps
+  step 1,679,360  upd   820  pol -0.0036  val 0.2148  ent 0.763  ec 0.0150  rew +4.730  sr  94.0%  col   6.0%  488 fps
+  step 1,699,840  upd   830  pol -0.0038  val 0.1800  ent 0.802  ec 0.0149  rew +4.857  sr  96.0%  col   4.0%  488 fps
+  step 1,720,320  upd   840  pol -0.0036  val 0.1842  ent 0.704  ec 0.0148  rew +4.892  sr  96.5%  col   3.5%  488 fps
+  step 1,740,800  upd   850  pol -0.0065  val 0.1764  ent 0.765  ec 0.0148  rew +4.763  sr  94.5%  col   5.5%  488 fps
+  step 1,761,280  upd   860  pol -0.0049  val 0.2562  ent 0.720  ec 0.0147  rew +4.697  sr  93.5%  col   6.5%  488 fps
+  step 1,781,760  upd   870  pol -0.0039  val 0.2026  ent 0.681  ec 0.0147  rew +4.699  sr  93.5%  col   6.5%  488 fps
+  step 1,802,240  upd   880  pol -0.0040  val 0.2704  ent 0.660  ec 0.0146  rew +4.941  sr  97.5%  col   2.5%  488 fps
+  step 1,822,720  upd   890  pol -0.0029  val 0.1524  ent 0.784  ec 0.0145  rew +4.834  sr  96.0%  col   4.0%  489 fps
+  step 1,843,200  upd   900  pol -0.0071  val 0.2106  ent 0.766  ec 0.0145  rew +4.899  sr  96.5%  col   3.5%  489 fps
+  step 1,863,680  upd   910  pol -0.0051  val 0.2448  ent 0.754  ec 0.0144  rew +4.581  sr  91.5%  col   8.5%  489 fps
+  step 1,884,160  upd   920  pol -0.0047  val 0.2153  ent 0.703  ec 0.0143  rew +4.902  sr  96.5%  col   3.5%  489 fps
+  step 1,904,640  upd   930  pol -0.0049  val 0.1899  ent 0.737  ec 0.0143  rew +4.824  sr  95.5%  col   4.5%  489 fps
+  step 1,925,120  upd   940  pol -0.0043  val 0.1401  ent 0.726  ec 0.0142  rew +4.730  sr  94.0%  col   6.0%  489 fps
+  step 1,945,600  upd   950  pol -0.0045  val 0.2862  ent 0.707  ec 0.0142  rew +4.855  sr  96.0%  col   4.0%  489 fps
+  step 1,966,080  upd   960  pol -0.0069  val 0.2832  ent 0.704  ec 0.0141  rew +4.433  sr  89.0%  col  10.5%  489 fps
+  step 1,986,560  upd   970  pol -0.0042  val 0.1460  ent 0.714  ec 0.0140  rew +4.959  sr  97.5%  col   2.5%  489 fps
+
+  ── EVAL @ 2,000,896 ──  success rate: 87.5%
+
+  step 2,007,040  upd   980  pol -0.0062  val 0.1743  ent 0.708  ec 0.0140  rew +4.902  sr  96.5%  col   3.5%  489 fps
+  step 2,027,520  upd   990  pol -0.0067  val 0.3033  ent 0.646  ec 0.0139  rew +4.885  sr  96.5%  col   3.5%  489 fps
+  step 2,048,000  upd  1000  pol -0.0037  val 0.1412  ent 0.714  ec 0.0139  rew +4.891  sr  96.5%  col   3.5%  489 fps
+  step 2,068,480  upd  1010  pol -0.0036  val 0.2376  ent 0.717  ec 0.0138  rew +5.033  sr  98.5%  col   1.5%  489 fps
+  step 2,088,960  upd  1020  pol -0.0030  val 0.1781  ent 0.689  ec 0.0137  rew +4.913  sr  97.0%  col   3.0%  489 fps
+  step 2,109,440  upd  1030  pol -0.0028  val 0.1858  ent 0.687  ec 0.0137  rew +4.962  sr  97.5%  col   2.5%  489 fps
+  step 2,129,920  upd  1040  pol -0.0047  val 0.1842  ent 0.643  ec 0.0136  rew +4.543  sr  91.0%  col   9.0%  489 fps
+  step 2,150,400  upd  1050  pol -0.0034  val 0.1978  ent 0.692  ec 0.0135  rew +4.892  sr  96.5%  col   3.5%  489 fps
+  step 2,170,880  upd  1060  pol -0.0037  val 0.1791  ent 0.702  ec 0.0135  rew +4.939  sr  97.5%  col   2.5%  489 fps
+  step 2,191,360  upd  1070  pol -0.0022  val 0.2557  ent 0.697  ec 0.0134  rew +4.879  sr  96.5%  col   3.5%  489 fps
+  step 2,211,840  upd  1080  pol -0.0026  val 0.1529  ent 0.789  ec 0.0134  rew +5.002  sr  98.0%  col   2.0%  489 fps
+  step 2,232,320  upd  1090  pol -0.0042  val 0.2134  ent 0.727  ec 0.0133  rew +4.957  sr  97.5%  col   2.5%  489 fps
+  step 2,252,800  upd  1100  pol -0.0033  val 0.2014  ent 0.706  ec 0.0132  rew +5.020  sr  98.5%  col   1.5%  489 fps
+  step 2,273,280  upd  1110  pol -0.0028  val 0.1578  ent 0.711  ec 0.0132  rew +5.000  sr  98.0%  col   2.0%  489 fps
+  step 2,293,760  upd  1120  pol -0.0037  val 0.1649  ent 0.703  ec 0.0131  rew +4.725  sr  94.5%  col   6.0%  489 fps
+  step 2,314,240  upd  1130  pol -0.0035  val 0.1463  ent 0.728  ec 0.0131  rew +4.726  sr  94.0%  col   6.0%  489 fps
+  step 2,334,720  upd  1140  pol -0.0024  val 0.1701  ent 0.678  ec 0.0130  rew +4.767  sr  94.5%  col   5.5%  489 fps
+  step 2,355,200  upd  1150  pol -0.0023  val 0.2008  ent 0.599  ec 0.0129  rew +4.978  sr  98.0%  col   2.0%  489 fps
+  step 2,375,680  upd  1160  pol -0.0041  val 0.1176  ent 0.608  ec 0.0129  rew +4.619  sr  92.0%  col   7.0%  489 fps
+  step 2,396,160  upd  1170  pol -0.0035  val 0.1431  ent 0.723  ec 0.0128  rew +4.935  sr  97.0%  col   3.0%  489 fps
+  step 2,416,640  upd  1180  pol -0.0045  val 0.1185  ent 0.685  ec 0.0128  rew +4.961  sr  97.5%  col   2.5%  489 fps
+  step 2,437,120  upd  1190  pol -0.0060  val 0.1655  ent 0.665  ec 0.0127  rew +4.957  sr  97.5%  col   2.5%  489 fps
+  step 2,457,600  upd  1200  pol -0.0076  val 0.1785  ent 0.636  ec 0.0126  rew +4.854  sr  96.0%  col   4.0%  489 fps
+  step 2,478,080  upd  1210  pol -0.0070  val 0.2333  ent 0.669  ec 0.0126  rew +4.856  sr  96.0%  col   4.0%  489 fps
+  step 2,498,560  upd  1220  pol -0.0016  val 0.1648  ent 0.727  ec 0.0125  rew +4.927  sr  97.0%  col   3.0%  489 fps
+  step 2,519,040  upd  1230  pol -0.0056  val 0.1821  ent 0.711  ec 0.0124  rew +5.017  sr  98.5%  col   1.5%  489 fps
+  step 2,539,520  upd  1240  pol -0.0029  val 0.1225  ent 0.764  ec 0.0124  rew +4.966  sr  97.5%  col   2.5%  489 fps
+  step 2,560,000  upd  1250  pol -0.0031  val 0.1763  ent 0.640  ec 0.0123  rew +5.013  sr  98.5%  col   1.5%  489 fps
+  step 2,580,480  upd  1260  pol -0.0045  val 0.1754  ent 0.641  ec 0.0123  rew +4.903  sr  96.5%  col   3.5%  489 fps
+  step 2,600,960  upd  1270  pol -0.0038  val 0.1459  ent 0.668  ec 0.0122  rew +5.013  sr  98.5%  col   1.5%  489 fps
+  step 2,621,440  upd  1280  pol -0.0034  val 0.1341  ent 0.684  ec 0.0121  rew +4.979  sr  98.0%  col   2.0%  489 fps
+  step 2,641,920  upd  1290  pol -0.0048  val 0.2629  ent 0.592  ec 0.0121  rew +5.016  sr  98.5%  col   1.5%  489 fps
+  step 2,662,400  upd  1300  pol -0.0053  val 0.1710  ent 0.634  ec 0.0120  rew +4.966  sr  97.5%  col   2.5%  489 fps
+  step 2,682,880  upd  1310  pol -0.0024  val 0.1221  ent 0.671  ec 0.0120  rew +5.073  sr  99.5%  col   0.5%  489 fps
+  step 2,703,360  upd  1320  pol -0.0074  val 0.1246  ent 0.662  ec 0.0119  rew +4.960  sr  97.5%  col   2.5%  489 fps
+  step 2,723,840  upd  1330  pol -0.0034  val 0.1584  ent 0.652  ec 0.0118  rew +5.035  sr  99.0%  col   1.0%  490 fps
+  step 2,744,320  upd  1340  pol -0.0035  val 0.1963  ent 0.733  ec 0.0118  rew +5.014  sr  98.5%  col   1.5%  490 fps
+  step 2,764,800  upd  1350  pol -0.0040  val 0.1125  ent 0.709  ec 0.0117  rew +5.055  sr  99.0%  col   1.0%  490 fps
+  step 2,785,280  upd  1360  pol -0.0050  val 0.1339  ent 0.705  ec 0.0116  rew +4.959  sr  97.5%  col   2.5%  490 fps
+  step 2,805,760  upd  1370  pol -0.0028  val 0.1054  ent 0.732  ec 0.0116  rew +4.936  sr  97.0%  col   3.0%  490 fps
+  step 2,826,240  upd  1380  pol -0.0031  val 0.1029  ent 0.774  ec 0.0115  rew +4.918  sr  97.0%  col   3.0%  490 fps
+  step 2,846,720  upd  1390  pol -0.0028  val 0.1464  ent 0.654  ec 0.0115  rew +4.799  sr  95.5%  col   4.5%  490 fps
+  step 2,867,200  upd  1400  pol -0.0065  val 0.2330  ent 0.665  ec 0.0114  rew +4.920  sr  97.0%  col   3.0%  490 fps
+  step 2,887,680  upd  1410  pol -0.0028  val 0.1264  ent 0.639  ec 0.0113  rew +5.025  sr  98.5%  col   1.5%  490 fps
+  step 2,908,160  upd  1420  pol -0.0059  val 0.1920  ent 0.692  ec 0.0113  rew +4.989  sr  98.0%  col   2.0%  490 fps
+  step 2,928,640  upd  1430  pol -0.0044  val 0.1049  ent 0.680  ec 0.0112  rew +4.900  sr  96.5%  col   3.5%  490 fps
+  step 2,949,120  upd  1440  pol -0.0028  val 0.1487  ent 0.751  ec 0.0112  rew +5.052  sr  99.0%  col   1.0%  490 fps
+  step 2,969,600  upd  1450  pol -0.0043  val 0.1189  ent 0.699  ec 0.0111  rew +4.893  sr  96.5%  col   3.5%  490 fps
+  step 2,990,080  upd  1460  pol -0.0050  val 0.1021  ent 0.693  ec 0.0110  rew +4.854  sr  96.0%  col   3.5%  490 fps
+
+  ── EVAL @ 3,000,320 ──  success rate: 100.0%
+
+  step 3,010,560  upd  1470  pol -0.0051  val 0.1211  ent 0.663  ec 0.0110  rew +4.985  sr  98.0%  col   2.0%  490 fps
+  step 3,031,040  upd  1480  pol -0.0056  val 0.1339  ent 0.704  ec 0.0109  rew +4.986  sr  98.0%  col   2.0%  490 fps
+  step 3,051,520  upd  1490  pol -0.0079  val 0.1334  ent 0.666  ec 0.0108  rew +5.013  sr  98.5%  col   1.5%  490 fps
+  step 3,072,000  upd  1500  pol -0.0039  val 0.1053  ent 0.665  ec 0.0108  rew +4.994  sr  98.0%  col   2.0%  490 fps
+  step 3,092,480  upd  1510  pol -0.0038  val 0.0803  ent 0.805  ec 0.0107  rew +5.124  sr 100.0%  col   0.0%  490 fps
+  step 3,112,960  upd  1520  pol -0.0021  val 0.1258  ent 0.726  ec 0.0107  rew +5.037  sr  98.5%  col   1.5%  490 fps
+  step 3,133,440  upd  1530  pol -0.0005  val 0.1150  ent 0.692  ec 0.0106  rew +5.089  sr  99.5%  col   0.5%  490 fps
+  step 3,153,920  upd  1540  pol -0.0037  val 0.0962  ent 0.711  ec 0.0105  rew +4.886  sr  96.5%  col   3.5%  490 fps
+  step 3,174,400  upd  1550  pol -0.0047  val 0.0977  ent 0.785  ec 0.0105  rew +5.006  sr  98.0%  col   2.0%  490 fps
+  step 3,194,880  upd  1560  pol -0.0027  val 0.0942  ent 0.727  ec 0.0104  rew +4.969  sr  98.5%  col   2.0%  490 fps
+  step 3,215,360  upd  1570  pol -0.0044  val 0.1074  ent 0.690  ec 0.0104  rew +5.026  sr  98.5%  col   1.5%  490 fps
+  step 3,235,840  upd  1580  pol -0.0042  val 0.1365  ent 0.696  ec 0.0103  rew +5.026  sr  98.5%  col   1.5%  490 fps
+  step 3,256,320  upd  1590  pol -0.0019  val 0.0811  ent 0.701  ec 0.0102  rew +5.103  sr  99.5%  col   0.5%  490 fps
+  step 3,276,800  upd  1600  pol -0.0038  val 0.1903  ent 0.686  ec 0.0102  rew +5.083  sr  99.5%  col   0.5%  490 fps
+  step 3,297,280  upd  1610  pol -0.0021  val 0.0723  ent 0.615  ec 0.0101  rew +4.899  sr  96.5%  col   3.5%  490 fps
+  step 3,317,760  upd  1620  pol -0.0022  val 0.0682  ent 0.634  ec 0.0100  rew +4.930  sr  97.0%  col   3.0%  490 fps
+  step 3,338,240  upd  1630  pol -0.0038  val 0.1013  ent 0.672  ec 0.0100  rew +4.991  sr  98.0%  col   2.0%  490 fps
+  step 3,358,720  upd  1640  pol -0.0061  val 0.0922  ent 0.649  ec 0.0099  rew +5.120  sr 100.0%  col   0.0%  490 fps
+  step 3,379,200  upd  1650  pol -0.0028  val 0.1040  ent 0.688  ec 0.0099  rew +5.050  sr  99.0%  col   1.0%  490 fps
+  step 3,399,680  upd  1660  pol -0.0047  val 0.1968  ent 0.679  ec 0.0098  rew +5.092  sr  99.5%  col   0.5%  490 fps
+  step 3,420,160  upd  1670  pol -0.0057  val 0.1712  ent 0.545  ec 0.0097  rew +4.923  sr  97.0%  col   2.0%  490 fps
+  step 3,440,640  upd  1680  pol -0.0034  val 0.1056  ent 0.542  ec 0.0097  rew +4.878  sr  97.0%  col   3.5%  490 fps
+  step 3,461,120  upd  1690  pol -0.0050  val 0.1249  ent 0.631  ec 0.0096  rew +5.089  sr  99.5%  col   0.5%  490 fps
+  step 3,481,600  upd  1700  pol -0.0039  val 0.0914  ent 0.650  ec 0.0096  rew +5.126  sr 100.0%  col   0.0%  490 fps
+  step 3,502,080  upd  1710  pol -0.0033  val 0.1047  ent 0.657  ec 0.0095  rew +4.937  sr  97.0%  col   3.0%  490 fps
+  step 3,522,560  upd  1720  pol -0.0024  val 0.1104  ent 0.683  ec 0.0094  rew +5.050  sr  99.0%  col   1.0%  490 fps
+  step 3,543,040  upd  1730  pol -0.0029  val 0.0843  ent 0.633  ec 0.0094  rew +4.863  sr  96.0%  col   3.0%  490 fps
+  step 3,563,520  upd  1740  pol -0.0050  val 0.0951  ent 0.689  ec 0.0093  rew +5.017  sr  98.5%  col   1.5%  490 fps
+  step 3,584,000  upd  1750  pol -0.0027  val 0.0959  ent 0.705  ec 0.0092  rew +5.093  sr  99.5%  col   0.5%  490 fps
+  step 3,604,480  upd  1760  pol -0.0008  val 0.0893  ent 0.633  ec 0.0092  rew +4.915  sr  97.0%  col   3.0%  490 fps
+  step 3,624,960  upd  1770  pol -0.0059  val 0.0969  ent 0.664  ec 0.0091  rew +5.024  sr  98.5%  col   1.5%  490 fps
+  step 3,645,440  upd  1780  pol -0.0036  val 0.1263  ent 0.639  ec 0.0091  rew +5.063  sr  99.0%  col   1.0%  490 fps
+  step 3,665,920  upd  1790  pol -0.0034  val 0.0968  ent 0.609  ec 0.0090  rew +5.019  sr  98.5%  col   1.5%  490 fps
+  step 3,686,400  upd  1800  pol -0.0037  val 0.1447  ent 0.640  ec 0.0089  rew +4.946  sr  97.5%  col   3.0%  491 fps
+  step 3,706,880  upd  1810  pol -0.0039  val 0.1899  ent 0.664  ec 0.0089  rew +4.997  sr  98.0%  col   2.0%  491 fps
+  step 3,727,360  upd  1820  pol -0.0042  val 0.0867  ent 0.660  ec 0.0088  rew +4.910  sr  97.0%  col   2.5%  491 fps
+  step 3,747,840  upd  1830  pol -0.0019  val 0.0622  ent 0.587  ec 0.0088  rew +4.970  sr  98.0%  col   2.0%  491 fps
+  step 3,768,320  upd  1840  pol -0.0042  val 0.1665  ent 0.717  ec 0.0087  rew +5.083  sr  99.5%  col   0.5%  491 fps
+  step 3,788,800  upd  1850  pol -0.0038  val 0.0784  ent 0.723  ec 0.0086  rew +4.989  sr  98.0%  col   2.0%  491 fps
+  step 3,809,280  upd  1860  pol -0.0038  val 0.0864  ent 0.637  ec 0.0086  rew +4.991  sr  98.0%  col   2.0%  491 fps
+  step 3,829,760  upd  1870  pol -0.0052  val 0.1651  ent 0.647  ec 0.0085  rew +5.085  sr  99.5%  col   0.5%  491 fps
+  step 3,850,240  upd  1880  pol -0.0022  val 0.0899  ent 0.645  ec 0.0084  rew +5.108  sr  99.5%  col   0.5%  491 fps
+  step 3,870,720  upd  1890  pol -0.0043  val 0.1969  ent 0.721  ec 0.0084  rew +5.008  sr  98.5%  col   1.5%  491 fps
+  step 3,891,200  upd  1900  pol -0.0029  val 0.0924  ent 0.588  ec 0.0083  rew +4.901  sr  97.0%  col   2.5%  491 fps
+  step 3,911,680  upd  1910  pol -0.0021  val 0.0822  ent 0.692  ec 0.0083  rew +4.999  sr  98.0%  col   2.0%  491 fps
+  step 3,932,160  upd  1920  pol -0.0032  val 0.0925  ent 0.629  ec 0.0082  rew +5.114  sr 100.0%  col   0.0%  491 fps
+  step 3,952,640  upd  1930  pol -0.0042  val 0.0709  ent 0.695  ec 0.0081  rew +5.089  sr  99.5%  col   0.5%  491 fps
+  step 3,973,120  upd  1940  pol -0.0038  val 0.0816  ent 0.702  ec 0.0081  rew +5.053  sr  99.0%  col   1.0%  491 fps
+  step 3,993,600  upd  1950  pol -0.0032  val 0.1512  ent 0.679  ec 0.0080  rew +5.066  sr  99.0%  col   1.0%  491 fps
+
+  ── EVAL @ 4,001,792 ──  success rate: 100.0%
+
+  step 4,014,080  upd  1960  pol -0.0071  val 0.1498  ent 0.613  ec 0.0080  rew +5.099  sr  99.5%  col   0.5%  491 fps
+  step 4,034,560  upd  1970  pol -0.0030  val 0.0821  ent 0.546  ec 0.0079  rew +5.020  sr  98.5%  col   1.5%  491 fps
+  step 4,055,040  upd  1980  pol -0.0027  val 0.1295  ent 0.604  ec 0.0078  rew +5.060  sr  99.0%  col   1.0%  491 fps
+  step 4,075,520  upd  1990  pol -0.0028  val 0.0924  ent 0.606  ec 0.0078  rew +4.951  sr  97.5%  col   2.5%  491 fps
+  step 4,096,000  upd  2000  pol -0.0057  val 0.2279  ent 0.620  ec 0.0077  rew +5.063  sr  99.0%  col   1.0%  491 fps
+  step 4,116,480  upd  2010  pol -0.0040  val 0.0842  ent 0.640  ec 0.0077  rew +5.066  sr  99.0%  col   1.0%  492 fps
+  step 4,136,960  upd  2020  pol -0.0037  val 0.0879  ent 0.544  ec 0.0076  rew +4.980  sr  98.0%  col   2.0%  492 fps
+  step 4,157,440  upd  2030  pol -0.0039  val 0.1148  ent 0.604  ec 0.0075  rew +5.023  sr  98.5%  col   1.0%  492 fps
+  step 4,177,920  upd  2040  pol -0.0051  val 0.0599  ent 0.559  ec 0.0075  rew +5.096  sr  99.5%  col   0.5%  492 fps
+  step 4,198,400  upd  2050  pol -0.0039  val 0.0797  ent 0.631  ec 0.0074  rew +5.045  sr  99.0%  col   1.0%  492 fps
+  step 4,218,880  upd  2060  pol -0.0056  val 0.1544  ent 0.631  ec 0.0073  rew +5.125  sr 100.0%  col   0.0%  492 fps
+  step 4,239,360  upd  2070  pol -0.0026  val 0.1029  ent 0.682  ec 0.0073  rew +4.927  sr  97.0%  col   2.5%  492 fps
+  step 4,259,840  upd  2080  pol -0.0041  val 0.0817  ent 0.589  ec 0.0072  rew +5.046  sr  99.0%  col   1.0%  492 fps
+  step 4,280,320  upd  2090  pol -0.0025  val 0.0777  ent 0.652  ec 0.0072  rew +5.096  sr  99.5%  col   0.5%  492 fps
+  step 4,300,800  upd  2100  pol -0.0030  val 0.0697  ent 0.698  ec 0.0071  rew +5.066  sr  99.0%  col   1.0%  492 fps
+  step 4,321,280  upd  2110  pol -0.0057  val 0.1175  ent 0.583  ec 0.0070  rew +4.807  sr  95.5%  col   4.0%  492 fps
+  step 4,341,760  upd  2120  pol -0.0059  val 0.0919  ent 0.625  ec 0.0070  rew +5.091  sr 100.0%  col   0.5%  492 fps
+  step 4,362,240  upd  2130  pol -0.0032  val 0.0789  ent 0.641  ec 0.0069  rew +5.013  sr  98.5%  col   1.5%  492 fps
+  step 4,382,720  upd  2140  pol -0.0032  val 0.0836  ent 0.533  ec 0.0069  rew +5.074  sr  99.5%  col   0.5%  492 fps
+  step 4,403,200  upd  2150  pol -0.0039  val 0.0609  ent 0.615  ec 0.0068  rew +5.066  sr  99.0%  col   1.0%  492 fps
+  step 4,423,680  upd  2160  pol -0.0026  val 0.1334  ent 0.626  ec 0.0067  rew +5.095  sr  99.5%  col   0.5%  492 fps
+  step 4,444,160  upd  2170  pol -0.0026  val 0.0576  ent 0.588  ec 0.0067  rew +5.119  sr 100.0%  col   0.0%  492 fps
+  step 4,464,640  upd  2180  pol -0.0060  val 0.1320  ent 0.587  ec 0.0066  rew +5.090  sr  99.5%  col   0.5%  492 fps
+  step 4,485,120  upd  2190  pol -0.0035  val 0.1020  ent 0.517  ec 0.0065  rew +5.056  sr  99.0%  col   1.0%  492 fps
+  step 4,505,600  upd  2200  pol -0.0065  val 0.2050  ent 0.532  ec 0.0065  rew +5.065  sr  99.0%  col   1.0%  492 fps
+  step 4,526,080  upd  2210  pol -0.0058  val 0.0774  ent 0.590  ec 0.0064  rew +5.092  sr  99.5%  col   0.5%  492 fps
+  step 4,546,560  upd  2220  pol -0.0048  val 0.0715  ent 0.534  ec 0.0064  rew +5.056  sr  99.0%  col   1.0%  492 fps
+  step 4,567,040  upd  2230  pol -0.0048  val 0.0812  ent 0.546  ec 0.0063  rew +5.020  sr  98.5%  col   0.5%  492 fps
+  step 4,587,520  upd  2240  pol -0.0049  val 0.1281  ent 0.642  ec 0.0062  rew +5.003  sr  98.0%  col   2.0%  492 fps
+  step 4,608,000  upd  2250  pol -0.0023  val 0.0770  ent 0.574  ec 0.0062  rew +5.080  sr  99.5%  col   0.5%  492 fps
+  step 4,628,480  upd  2260  pol -0.0055  val 0.0579  ent 0.568  ec 0.0061  rew +4.954  sr  97.5%  col   2.5%  492 fps
+  step 4,648,960  upd  2270  pol -0.0029  val 0.0691  ent 0.627  ec 0.0061  rew +5.090  sr  99.5%  col   0.5%  493 fps
+  step 4,669,440  upd  2280  pol -0.0052  val 0.0989  ent 0.595  ec 0.0060  rew +4.967  sr  97.5%  col   2.5%  493 fps
+  step 4,689,920  upd  2290  pol -0.0026  val 0.0758  ent 0.673  ec 0.0059  rew +5.093  sr  99.5%  col   0.5%  493 fps
+  step 4,710,400  upd  2300  pol -0.0036  val 0.0982  ent 0.570  ec 0.0059  rew +5.127  sr 100.0%  col   0.0%  493 fps
+  step 4,730,880  upd  2310  pol -0.0047  val 0.1791  ent 0.687  ec 0.0058  rew +5.135  sr 100.0%  col   0.0%  493 fps
+  step 4,751,360  upd  2320  pol -0.0060  val 0.0806  ent 0.649  ec 0.0057  rew +5.034  sr  98.5%  col   1.5%  493 fps
+  step 4,771,840  upd  2330  pol -0.0050  val 0.0855  ent 0.620  ec 0.0057  rew +5.002  sr  98.5%  col   1.5%  493 fps
+  step 4,792,320  upd  2340  pol -0.0044  val 0.0777  ent 0.629  ec 0.0056  rew +5.115  sr 100.0%  col   0.0%  493 fps
+  step 4,812,800  upd  2350  pol -0.0024  val 0.0651  ent 0.556  ec 0.0056  rew +5.116  sr 100.0%  col   0.0%  493 fps
+  step 4,833,280  upd  2360  pol -0.0021  val 0.0728  ent 0.462  ec 0.0055  rew +4.974  sr  97.5%  col   2.5%  493 fps
+  step 4,853,760  upd  2370  pol -0.0050  val 0.1059  ent 0.529  ec 0.0054  rew +5.077  sr  99.5%  col   0.5%  493 fps
+  step 4,874,240  upd  2380  pol -0.0046  val 0.0704  ent 0.508  ec 0.0054  rew +5.055  sr  99.0%  col   1.0%  493 fps
+  step 4,894,720  upd  2390  pol -0.0033  val 0.0409  ent 0.480  ec 0.0053  rew +5.043  sr  98.5%  col   0.5%  493 fps
+  step 4,915,200  upd  2400  pol -0.0044  val 0.1018  ent 0.557  ec 0.0053  rew +5.094  sr  99.5%  col   0.5%  493 fps
+  step 4,935,680  upd  2410  pol -0.0017  val 0.0682  ent 0.590  ec 0.0052  rew +5.022  sr  98.5%  col   1.5%  493 fps
+  step 4,956,160  upd  2420  pol -0.0032  val 0.0798  ent 0.590  ec 0.0051  rew +5.095  sr  99.5%  col   0.5%  493 fps
+  step 4,976,640  upd  2430  pol -0.0049  val 0.1763  ent 0.506  ec 0.0051  rew +5.124  sr 100.0%  col   0.0%  493 fps
+  step 4,997,120  upd  2440  pol -0.0027  val 0.1863  ent 0.509  ec 0.0050  rew +5.060  sr  99.0%  col   1.0%  493 fps
+
+  ── EVAL @ 4,999,168 (final) ──  success rate: 100.0%
+
+Done in 169.0 min. Best SR: 100.0%  Checkpoint → DRL/checkpoints/MLP_pystretch_s0.pth
