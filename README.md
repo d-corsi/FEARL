@@ -2,8 +2,6 @@
 
 Safe navigation with language grounding, runtime shielding, and formal verification.
 
-The robot navigates a 2.5×1.8m arena toward one of three colour-coded targets, identified by a natural-language prompt. A suite of policy architectures is provided — from a simple MLP baseline to SmolVLM2-backed vision-language models — all compatible with the same training, evaluation, shielding, and verification pipeline.
-
 ---
 
 ## Table of Contents
